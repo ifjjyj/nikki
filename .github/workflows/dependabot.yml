@@ -16,11 +16,11 @@ jobs:
     steps:
       - id: checkout
         name: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           repository: ${{ github.repository }}
           ref: main
-          path: OpenWrt-nikki
+          path: nkki
       - id: info
         name: info
         run: |
@@ -68,11 +68,11 @@ jobs:
     steps:
       - id: checkout
         name: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           repository: ${{ github.repository }}
           ref: main
-          path: OpenWrt-nikki
+          path: nkki
       - id: update
         name: update
         run: |
@@ -84,7 +84,7 @@ jobs:
         name: pr
         uses: peter-evans/create-pull-request@v8
         with:
-          path: OpenWrt-nikki
+          path: nkki
           branch: dependabot/mihomo-alpha
           commit-message: "chore: update mihomo-alpha to ${{ needs.get_latest_alpha_info.outputs.short_commit_sha }}"
           title: "chore: update mihomo-alpha to ${{ needs.get_latest_alpha_info.outputs.short_commit_sha }}"
@@ -97,11 +97,11 @@ jobs:
     steps:
       - id: checkout
         name: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           repository: ${{ github.repository }}
           ref: main
-          path: OpenWrt-nikki
+          path: nkki
       - id: info
         name: info
         run: |
@@ -115,7 +115,7 @@ jobs:
     steps:
       - id: checkout
         name: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           repository: 'MetaCubeX/mihomo'
           ref: 'Meta'
@@ -148,11 +148,11 @@ jobs:
     steps:
       - id: checkout
         name: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           repository: ${{ github.repository }}
           ref: main
-          path: OpenWrt-nikki
+          path: nkki
       - id: update
         name: update
         run: |
@@ -164,7 +164,7 @@ jobs:
         name: pr
         uses: peter-evans/create-pull-request@v8
         with:
-          path: OpenWrt-nikki
+          path: nikki
           branch: dependabot/mihomo-meta
           commit-message: "chore: update mihomo-meta to ${{ needs.get_latest_meta_info.outputs.latest_tag }}"
           title: "chore: update mihomo-meta to ${{ needs.get_latest_meta_info.outputs.latest_tag }}"
