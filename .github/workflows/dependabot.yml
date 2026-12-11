@@ -20,7 +20,7 @@ jobs:
         with:
           repository: ${{ github.repository }}
           ref: main
-          path: nkki
+          path: nikki
       - id: info
         name: info
         run: |
@@ -72,7 +72,7 @@ jobs:
         with:
           repository: ${{ github.repository }}
           ref: main
-          path: nkki
+          path: nikki
       - id: update
         name: update
         run: |
@@ -84,7 +84,7 @@ jobs:
         name: pr
         uses: peter-evans/create-pull-request@v8
         with:
-          path: nkki
+          path: nikki
           branch: dependabot/mihomo-alpha
           commit-message: "chore: update mihomo-alpha to ${{ needs.get_latest_alpha_info.outputs.short_commit_sha }}"
           title: "chore: update mihomo-alpha to ${{ needs.get_latest_alpha_info.outputs.short_commit_sha }}"
@@ -101,7 +101,7 @@ jobs:
         with:
           repository: ${{ github.repository }}
           ref: main
-          path: nkki
+          path: nikki
       - id: info
         name: info
         run: |
@@ -152,7 +152,7 @@ jobs:
         with:
           repository: ${{ github.repository }}
           ref: main
-          path: nkki
+          path: nikki
       - id: update
         name: update
         run: |
